@@ -1,7 +1,11 @@
 name: instrumentation-tests-on-push
 run-name: Instrumentation Tests on Push
 
-on: push
+on:
+  push:
+    branches:
+      - main
+      - develop
 
 jobs:
   build:
